@@ -96,12 +96,13 @@ onUnmounted(() => {
   overflow-x: auto;
   overflow-y: hidden;
   white-space: nowrap;
-  scroll-behavior: auto;
+  scroll-behavior: auto; /*滚动无平滑缓动，瞬间移动*/
   -webkit-overflow-scrolling: touch;
   width: 100%;
   user-select: none;
   scrollbar-width: none;
 }
+/* Chrome、Edge、Safari 隐藏滚动条 */
 .scroll-container::-webkit-scrollbar {
   display: none;
 }

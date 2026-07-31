@@ -111,8 +111,8 @@ const items = [
         <ExploreTem class="explorebtn"></ExploreTem>
       </div>
     </div>
-    <CardScroll class="Card" :userInfo="userlist1" :speed="40"></CardScroll>
-    <CardScroll class="Card" :userInfo="userlist2" :speed="30"></CardScroll>
+    <CardScroll class="Card" :userInfo="userlist1" :speed="30"></CardScroll>
+    <CardScroll class="Card" :userInfo="userlist2" :speed="20"></CardScroll>
     <div class="digital">
       <div class="increase" v-for="item in items" :key="item.id">
         <DigitalAutoincreter
@@ -129,7 +129,7 @@ const items = [
       <StartforFreebtn class="startbtn"></StartforFreebtn>
       <img
         src="https://codesandbox.io/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fimage.4a712740.png&w=3840&q=75"
-        />
+      />
     </div>
   </div>
 </template>
@@ -179,7 +179,7 @@ const items = [
   align-items: center;
   text-align: center;
 }
-.joinfu{
+.joinfu {
   font-size: 80px;
   font-weight: 500;
 }

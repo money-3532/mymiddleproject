@@ -50,42 +50,6 @@ import NewsSection from '@/components/Header/NewsSection.vue'
   </div>
 </template>
 <style scoped>
-.hero-section1 {
-  display: flex;
-  align-items: center;
-  padding: 8px 250px;
-  background-color: #c1f05c;
-}
-.new {
-  padding: 4px 7px;
-  border: none;
-  font-size: 12px;
-  border-radius: 50px;
-  color: rgb(223, 222, 222);
-  background-color: black;
-}
-.newswords {
-  flex: 1;
-  margin-left: 10px;
-  font-size: 12px;
-}
-.strongwords {
-  color: black;
-  text-decoration-line: underline;
-}
-.learnmorebtn {
-  color: #e4ffa6;
-  background-color: black;
-  padding: 5px 6px;
-  font-size: 12px;
-  border-radius: 5px;
-}
-.learnmorebtn:hover {
-  cursor: pointer;
-  color: #d6d3d3;
-  transition: all 0.3s;
-}
-
 .hero-section2 {
   background-color: rgb(26, 26, 26);
   padding: 70px 300px;
@@ -155,16 +119,6 @@ import NewsSection from '@/components/Header/NewsSection.vue'
     -webkit-text-stroke: 2px #f6f6f6;
   }
   100% {
-    -webkit-text-stroke: 0;
-  }
-}
-@keyframes title-second-stroke-line {
-  0% {
-    color: transparent;
-    -webkit-text-stroke: 2px #f6f6f6;
-  }
-  100% {
-    color: #f1ffba;
     -webkit-text-stroke: 0;
   }
 }

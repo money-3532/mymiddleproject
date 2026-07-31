@@ -29,7 +29,7 @@ const props = defineProps({
 </template>
 <style>
 .headerNavItems {
-  top:100%;
+  top: 100%;
   position: relative;
   display: flex;
   align-items: center;
